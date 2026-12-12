@@ -1,0 +1,23 @@
+# Fancy-Shit-Dinner – Projektleitfaden
+
+Stand: 12.12.2026. Repository: archimedes314159/fancy-shit-dinner, Branch main.
+
+## Arbeitsweise
+Bei jeder neuen Unterhaltung zur Kochhomepage zuerst diese Datei lesen. Den aktuellen Code als maßgebliche Quelle prüfen; nur relevante Ausschnitte abrufen, soweit möglich. Änderungen gezielt vornehmen, bestehende Rezepte, Bilder und Funktionen erhalten. Vor einem Update den aktuellen Blob-SHA prüfen. Wesentliche Design- und Strukturentscheidungen sowie offene Aufgaben hier knapp nachführen. Keine privaten Daten oder Zugangsdaten in diesem öffentlichen Repository dokumentieren.
+
+## Aufbau
+Statische Homepage in index.html mit eingebettetem CSS und JavaScript. Hash-Navigation zu Rezeptkategorien und Einkaufslisten; die Startseite wird durch das Skript fancy-home-list aus den tatsächlichen Kategorien (main>section[id^="k"]) erzeugt. Die älteren Kacheln im HTML sind nicht die maßgebliche sichtbare Übersicht. Rezepte stehen in details.recipe mit Zutaten und Zubereitung. Einkaufslisten enthalten Mengen und Erfahrungswerte. CSS enthält mehrere aufeinanderfolgende Design-Overrides; bei Änderungen die Kaskade beachten.
+
+## Design
+- Name exakt Fancy-Shit-Dinner, mit Bindestrichen.
+- Nunito als allgemeine Schrift (Google Fonts).
+- Titelbild titelbild.webp mit klassischem Gericht; verspielter Kontrast durch leicht gedrehte Überschrift mit pinkem Schatten (CSS playful-hero).
+- Überraschte Comic-Ziege mit großen Augen: favicon.png als Favicon und im Titelbildbereich.
+- Keine zusätzlichen Titelbildtexte und keine Einleitung „Was möchtest du kochen?“.
+- Ruhige weiße Startseite, Kategorieüberschriften erhalten; links Kategoriebild, rechts Rezeptlinks, mobil untereinander. Dezente wechselnde Akzentfarben.
+- Kategorien: Pasten & Soßen, Suppen, Teige, Salate & Beilagen, Pasta, Spätzle & Sugo, Vegetarisch oder Fleisch als Nebendarsteller, Indisch & Ostasiatisch, Hauptspeisen, Nachspeisen. Einkaufslisten separat.
+
+## Inhalte und Fortsetzung
+Vorhandene Rezepte und Erfahrungswerte nicht ohne Auftrag umschreiben. Testrezepte ausdrücklich als solche kennzeichnen; unbestätigte Mengen nicht als erprobt darstellen. Neue Rezepte in passende bestehende Kategorie einfügen. Fehlende Fotos und Rezepte bei Bedarf ergänzen. Aktueller Code enthält bereits die pinke Überschrift und Ziege; die Darstellung im Browser wurde für diese Dokumentation nicht separat geprüft.
+
+Bei Chatwechsel genügt als Einstieg die Nennung der Kochhomepage oder Fancy-Shit-Dinner. Diese Datei dient als kompakte Übergabe, nicht als Ersatz für den aktuellen Code.
